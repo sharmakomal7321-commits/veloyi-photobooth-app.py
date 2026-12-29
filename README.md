@@ -1,0 +1,1 @@
+# veloyi-photobooth-app.py
